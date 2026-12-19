@@ -35,6 +35,7 @@ export default function Home() {
       description="Documentação da aplicação de gestão veterinária">
       <HomepageHeader />
       <main>
+        <h2 className={styles.sectionTitle}>As funcionalidades da nossa aplicação</h2>
         <HomepageFeatures />
       </main>
     </Layout>
