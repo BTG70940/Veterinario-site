@@ -4,6 +4,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
+import AboutSummary from '@site/src/components/AboutSummary';
 
 import styles from './index.module.css';
 
@@ -35,6 +36,7 @@ export default function Home() {
       description="Documentação da aplicação de gestão veterinária">
       <HomepageHeader />
       <main>
+        <AboutSummary />
         <h2 className={styles.sectionTitle}>As funcionalidades da nossa aplicação</h2>
         <HomepageFeatures />
       </main>
