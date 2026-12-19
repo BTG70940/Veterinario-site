@@ -1,25 +1,34 @@
-yangshun:
-  name: Yangshun Tay
-  title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
-  url: https://linkedin.com/in/yangshun
+bruno:
+  name: Bruno Torrado
+  title: Líder Supremo
+  url: https://github.com/BTG70940
   image_url: https://github.com/yangshun.png
-  page: true
-  socials:
-    x: yangshunz
-    linkedin: yangshun
-    github: yangshun
-    newsletter: https://www.greatfrontend.com
+
+
+
+lourenço:
+  name: Lourenço Romão 
+  title: Mão direita
+  url: https://github.com/lourenco52
+
+daniel:
+  name: Daniel Barros 
+  title: Slave
+  url: https://github.com/DanielBarrosualg
+
+viktor:
+  name: Viktor Maly 
+  title: Ukra
+  url: https://github.com/viktormaly01
 
 slorber:
   name: Sébastien Lorber
   title: Docusaurus maintainer
-  url: https://sebastienlorber.com
+  url: https://github.com/slorber
   image_url: https://github.com/slorber.png
-  page:
-    # customize the url of the author page at /blog/authors/<permalink>
-    permalink: '/all-sebastien-lorber-articles'
-  socials:
-    x: sebastienlorber
-    linkedin: sebastienlorber
-    github: slorber
-    newsletter: https://thisweekinreact.com
+
+yangshun:
+  name: Yangshun Tay
+  title: Docusaurus maintainer
+  url: https://github.com/yangshun
+  image_url: https://github.com/yangshun.png
