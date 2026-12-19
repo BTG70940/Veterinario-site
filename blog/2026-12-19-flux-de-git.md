@@ -6,7 +6,7 @@ tags: [git, equipa]
 
 Durante o desenvolvimento do nosso projeto, utilizámos Git e GitHub para organizar o trabalho em equipa, controlar as alterações ao código e facilitar a colaboração entre os diferentes membro.
 
-<!-- truncate -->
+{/* truncate */}
 
 Organização do trabalho
 
