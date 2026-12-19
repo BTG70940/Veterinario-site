@@ -1,6 +1,5 @@
 Diagrama da base de dados
 ```mermaid
-erDiagram
     DONOS ||--o{ ANIMAIS : possui
     ANIMAIS ||--o{ MEDICAMENTOS : recebe
     ANIMAIS ||--o{ CONSULTAS : realiza
