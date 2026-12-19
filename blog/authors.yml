@@ -20,3 +20,15 @@ viktor:
   name: Viktor Maly 
   title: Ukra
   url: https://github.com/viktormaly01
+
+slorber:
+  name: Sébastien Lorber
+  title: Docusaurus maintainer
+  url: https://github.com/slorber
+  image_url: https://github.com/slorber.png
+
+yangshun:
+  name: Yangshun Tay
+  title: Docusaurus maintainer
+  url: https://github.com/yangshun
+  image_url: https://github.com/yangshun.png
