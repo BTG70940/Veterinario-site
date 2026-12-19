@@ -1,6 +1,6 @@
 ---
 title: Fluxo de Git
-authors: [daniel, bruno, viktor, lourenço]
+authors: [daniel]
 tags: [git, equipa]
 ---
 
