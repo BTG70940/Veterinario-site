@@ -1,0 +1,14 @@
+.about {
+  padding: 3rem 0;
+}
+
+.imageWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+}
