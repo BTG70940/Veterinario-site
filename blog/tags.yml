@@ -17,3 +17,13 @@ hola:
   label: Hola
   permalink: /hola
   description: Hola tag description
+
+git:
+  label: Git
+  permalink: /git
+  description: Artigos sobre Git
+
+equipa:
+  label: Equipa
+  permalink: /equipa
+  description: Artigos sobre a equipa
