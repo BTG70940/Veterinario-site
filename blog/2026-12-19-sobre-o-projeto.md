@@ -1,5 +1,5 @@
 ---
-title: Fluxo de Git
+title: Sobre o projeto
 authors: [daniel]
 tags: [git, equipa]
 ---
