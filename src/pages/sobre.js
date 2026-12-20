@@ -19,10 +19,7 @@ export default function Sobre() {
             Uma ideia de estudantes da Universidade do Algarve que se tornou
             uma ferramenta usada no dia a dia de uma clínica veterinária.
           </p>
-          <div className={styles.imagemHero}>
-            {/* imagem de capa: equipa de estudantes ou campus */}
-            <span>Imagem de capa</span>
-          </div>
+            <img className={styles.foto} src="img/sobre/uni.jpg" alt="ISE no campus da Penha da ualg" />
         </div>
       </header>
 
