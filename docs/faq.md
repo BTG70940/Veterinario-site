@@ -10,6 +10,8 @@ Aqui encontras respostas às dúvidas mais comuns. Se não encontrares o que pro
 
 ## Conta e acesso
 
+---
+
 ### Como entro na aplicação?
 
 Usa o username e a palavra-passe que te foram atribuídos. Se for o teu primeiro acesso, pede à clínica para criar a tua conta.
@@ -19,6 +21,8 @@ Usa o username e a palavra-passe que te foram atribuídos. Se for o teu primeiro
 Sim. Pede à clínica para atualizar o email da tua conta, ou faz a alteração no teu perfil, se essa opção estiver disponível.
 
 ## Donos e animais
+
+---
 
 ### Como registo um novo dono?
 
@@ -38,6 +42,8 @@ Só é possível apagar registos com permissão. Antes de apagar, confirma se o 
 
 ## Consultas
 
+---
+
 ### Como marco uma consulta?
 
 Vai a **Marcação de consultas**, escolhe o dia e a hora, o animal e o veterinário. Confirma para gravar a marcação.
@@ -51,6 +57,8 @@ Sim. Abre a consulta na agenda e escolhe **Alterar** ou **Cancelar**. Se a consu
 Pode estar ocupado por outra consulta, fora do horário de funcionamento ou bloqueado pela clínica. Tenta outro dia ou outro veterinário.
 
 ## Vacinas e histórico
+
+---
 
 ### Como registo uma vacina?
 
@@ -66,6 +74,8 @@ Depende das notificações ativas na tua conta. Confirma nas definições da apl
 
 ## Pagamentos
 
+---
+
 ### Como registo um pagamento?
 
 Abre a consulta ou o tratamento associado e escolhe **Registar pagamento**. Indica o valor e o método de pagamento.
@@ -79,6 +89,8 @@ Sim. Vai a **Pagamentos** e pesquisa pelo dono, pelo animal ou pela data.
 Contacta a clínica para corrigir o registo. Não deves apagar pagamentos diretamente, para manter o histórico financeiro correto.
 
 ## Privacidade e dados
+
+---
 
 ### Quem pode ver os dados dos meus animais?
 
