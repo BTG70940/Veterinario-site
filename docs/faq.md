@@ -102,4 +102,4 @@ Confirma com a clínica ou com o responsável técnico onde os dados estão aloj
 
 ## Ainda com dúvidas?
 
-Contacta a clínica pelos canais indicados na página de [contactos](/contactos). Se encontrares um erro na aplicação, reporta-o no repositório do projeto.
+Contacta a clínica pelos canais indicados. Se encontrares um erro na aplicação, reporta-o no repositório do projeto.
