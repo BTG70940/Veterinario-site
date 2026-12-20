@@ -56,7 +56,11 @@ export default function Sobre() {
             </p>
           </div>
           <div className={styles.imagem}>
-            <div className={styles.placeholder}>Imagem: equipa de trabalho</div>
+            <img
+              className={styles.foto}
+              src="img/sobre/trabalho-pc.webp"
+              alt="Trabalhando no computador"
+            />
           </div>
         </section>
 
@@ -72,7 +76,11 @@ export default function Sobre() {
             </p>
           </div>
           <div className={styles.imagem}>
-            <div className={styles.placeholder}>Imagem: sessão de testes na clínica</div>
+            <img
+              className={styles.foto}
+              src="img/sobre/veterinario.jpg"
+              alt="Clinica veterinária"
+            />
           </div>
         </section>
 
