@@ -2,9 +2,6 @@ import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import styles from './sobre.module.css';
 
-// Substitui cada bloco <div className={styles.imagem}> por esta tag quando tiveres a imagem:
-// <img className={styles.foto} src="/img/sobre/nome-da-imagem.jpg" alt="Descrição da imagem" />
-
 export default function Sobre() {
   return (
     <Layout
@@ -19,7 +16,11 @@ export default function Sobre() {
             Uma ideia de estudantes da Universidade do Algarve que se tornou
             uma ferramenta usada no dia a dia de uma clínica veterinária.
           </p>
-            <img className={styles.foto} src="img/sobre/uni.jpg" alt="ISE no campus da Penha da ualg" />
+          <img
+            className={styles.fotoHero}
+            src="img/sobre/uni.jpg"
+            alt="ISE no campus da Penha da UALG"
+          />
         </div>
       </header>
 
@@ -36,7 +37,11 @@ export default function Sobre() {
             </p>
           </div>
           <div className={styles.imagem}>
-            <span>Imagem: primeira reunião de equipa</span>
+            <img
+              className={styles.foto}
+              src="img/sobre/equipa.png"
+              alt="Equipa de trabalho"
+            />
           </div>
         </section>
 
@@ -51,7 +56,7 @@ export default function Sobre() {
             </p>
           </div>
           <div className={styles.imagem}>
-            <span>Imagem: equipa de trabalho</span>
+            <div className={styles.placeholder}>Imagem: equipa de trabalho</div>
           </div>
         </section>
 
@@ -67,7 +72,7 @@ export default function Sobre() {
             </p>
           </div>
           <div className={styles.imagem}>
-            <span>Imagem: sessão de testes na clínica</span>
+            <div className={styles.placeholder}>Imagem: sessão de testes na clínica</div>
           </div>
         </section>
 
