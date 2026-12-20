@@ -11,7 +11,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Veterinario-site',
-  tagline: 'Dinosaurs are cool',
+  tagline: 'Gestão de clínicas veterinárias, simples e eficiente',
   favicon: 'img/favicon.svg',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -87,6 +87,11 @@ const config = {
         },
         items: [
           {
+            to: '/sobre',
+            label: 'Sobre nós',
+            position: 'left'
+          },
+          {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
             position: 'left',
@@ -107,8 +112,16 @@ const config = {
             title: 'Docs',
             items: [
               {
-                label: 'Docs',
-                to: '/docs/intro',
+                label: 'Instalação',
+                to: '/docs/instalacao',
+              },
+              {
+                label: 'Utilização',
+                to: '/docs/utilizacao',
+              },
+              {
+                label: 'Perguntas frequentes',
+                to: '/docs/faq',
               },
             ],
           },
@@ -122,7 +135,7 @@ const config = {
             ],
           },
           {
-            title: 'More',
+            title: 'Mais',
             items: [
               {
                 label: 'Blog',

@@ -1,4 +1,10 @@
-Diagrama da base de dados
+---
+sidebar_position: 4
+title: Arquitetura
+---
+
+
+## 1. Diagrama da base de dados
 ```mermaid
     DONOS ||--o{ ANIMAIS : possui
     ANIMAIS ||--o{ MEDICAMENTOS : recebe
