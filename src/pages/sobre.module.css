@@ -1,0 +1,112 @@
+.hero {
+  padding: 4rem 0 2rem;
+  text-align: center;
+}
+
+.titulo {
+  font-size: 2.6rem;
+  font-weight: 800;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  opacity: 0.85;
+}
+
+.fotoHero {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 16 / 7;
+  margin: 0 auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.bloco {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 3rem 0;
+}
+
+.inverso {
+  flex-direction: row-reverse;
+}
+
+.texto,
+.imagem {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.imagem {
+  display: flex;
+  justify-content: center;
+}
+
+.foto {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Espaço vazio enquanto não há imagem */
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 4 / 3;
+  border: 2px dashed var(--ifm-color-primary);
+  border-radius: 16px;
+  background: var(--ifm-color-primary-lightest);
+  color: var(--ifm-color-primary-darkest);
+  opacity: 0.8;
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.valores {
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.valores p {
+  opacity: 0.85;
+}
+
+.fecho {
+  text-align: center;
+  padding: 3rem 0;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.aviso {
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.6;
+  padding-bottom: 2rem;
+}
+
+@media (max-width: 996px) {
+  .bloco,
+  .inverso {
+    flex-direction: column;
+  }
+
+  .titulo {
+    font-size: 2rem;
+  }
+}

@@ -87,6 +87,11 @@ const config = {
         },
         items: [
           {
+            to: '/sobre',
+            label: 'Sobre nós',
+            position: 'left'
+          },
+          {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
             position: 'left',
