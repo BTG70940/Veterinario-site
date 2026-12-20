@@ -107,8 +107,16 @@ const config = {
             title: 'Docs',
             items: [
               {
-                label: 'Docs',
-                to: '/docs/intro',
+                label: 'Instalação',
+                to: '/docs/instalacao',
+              },
+              {
+                label: 'Utilização',
+                to: '/docs/utilizacao',
+              },
+              {
+                label: 'Perguntas frequentes',
+                to: '/docs/faq',
               },
             ],
           },
@@ -122,7 +130,7 @@ const config = {
             ],
           },
           {
-            title: 'More',
+            title: 'Mais',
             items: [
               {
                 label: 'Blog',
